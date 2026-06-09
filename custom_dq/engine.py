@@ -62,7 +62,7 @@ class DQEngine:
             try:
                 # Core of the engine - just call the function
                 # The function returns True (pass) or False (fail)
-                success = rule["fn"](df)
+                success = bool(rule["fn"](df))
                 icon    = "PASS" if success else "FAIL"
 
                 print(f"{icon:<8} {rule['severity']:<10} {rule['column']:<20} {rule['name']}")
