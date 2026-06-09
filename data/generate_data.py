@@ -93,7 +93,7 @@ def generate_orders(n_records=1000, inject_issues=True):
 if __name__ == "__main__":
     df = generate_orders(n_records=1000, inject_issues=True)
     
-    output_path = "/home/claude/dq_framework/data/orders_raw.csv"
+    output_path = "data/orders_raw.csv"
     df.to_csv(output_path, index=False)
     
     print(f"\n[DATA GEN] Dataset saved → {output_path}")
@@ -108,6 +108,6 @@ if __name__ == "__main__":
         "columns":       list(df.columns),
         "issues_injected": True
     }
-    with open("/home/claude/dq_framework/data/orders_meta.json", "w") as f:
+    with open("data/orders_meta.json", "w") as f:
         json.dump(meta, f, indent=2)
     print("\n[DATA GEN] Metadata saved → data/orders_meta.json")
