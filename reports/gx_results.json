@@ -1,0 +1,93 @@
+{
+  "run_time": "2026-06-09T11:57:01.185284",
+  "total_checks": 14,
+  "passed": 10,
+  "failed": 4,
+  "overall_pass": false,
+  "results": [
+    {
+      "expectation": "expect_table_columns_to_match_ordered_list",
+      "column": "TABLE",
+      "passed": true,
+      "extra": ""
+    },
+    {
+      "expectation": "expect_table_row_count_to_be_between",
+      "column": "TABLE",
+      "passed": true,
+      "extra": ""
+    },
+    {
+      "expectation": "expect_column_values_to_not_be_null",
+      "column": "order_id",
+      "passed": true,
+      "extra": ""
+    },
+    {
+      "expectation": "expect_column_values_to_be_unique",
+      "column": "order_id",
+      "passed": false,
+      "extra": "\u2190 10 bad rows (1.0%)"
+    },
+    {
+      "expectation": "expect_column_values_to_match_regex",
+      "column": "order_id",
+      "passed": true,
+      "extra": ""
+    },
+    {
+      "expectation": "expect_column_values_to_not_be_null",
+      "column": "customer_id",
+      "passed": true,
+      "extra": ""
+    },
+    {
+      "expectation": "expect_column_values_to_not_be_null",
+      "column": "product_id",
+      "passed": true,
+      "extra": ""
+    },
+    {
+      "expectation": "expect_column_values_to_not_be_null",
+      "column": "total_amount",
+      "passed": true,
+      "extra": ""
+    },
+    {
+      "expectation": "expect_column_values_to_not_be_null",
+      "column": "status",
+      "passed": true,
+      "extra": ""
+    },
+    {
+      "expectation": "expect_column_values_to_be_in_set",
+      "column": "status",
+      "passed": false,
+      "extra": "\u2190 5 bad rows (0.5%)"
+    },
+    {
+      "expectation": "expect_column_values_to_not_be_null",
+      "column": "customer_email",
+      "passed": true,
+      "extra": "\u2190 20 bad rows (2.0%)"
+    },
+    {
+      "expectation": "expect_column_values_to_be_between",
+      "column": "unit_price",
+      "passed": false,
+      "extra": "\u2190 10 bad rows (1.0%)"
+    },
+    {
+      "expectation": "expect_column_values_to_be_between",
+      "column": "quantity",
+      "passed": false,
+      "extra": "\u2190 3 bad rows (0.3%)"
+    },
+    {
+      "expectation": "expect_column_values_to_be_in_set",
+      "column": "region",
+      "passed": true,
+      "extra": ""
+    }
+  ]
+}
