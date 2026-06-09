@@ -1,0 +1,14 @@
+{
+  "engine": "Orders Pipeline",
+  "run_time": "2026-06-09T18:10:07.866923",
+  "total_rules": 12,
+  "passed": 6,
+  "failed": 6,
+  "critical_failures": 6,
+  "can_proceed": false,
+  "results": [
+    {
+      "rule": "No null order IDs",
+      "column": "order_id",
+      "severity": "CRITICAL",
+      "passed": 
