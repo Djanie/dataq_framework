@@ -7,7 +7,7 @@
 
 ## What This Project Is
 
-A production-style Data Quality framework for an orders pipeline. It validates data
+A production-style Data Quality framework for an orders pipeline. It validates data,
 coming from an API before it flows into a warehouse or downstream system.
 
 When data is bad and you don't catch it:
