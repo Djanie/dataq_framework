@@ -1,6 +1,6 @@
 {
   "engine": "Orders Pipeline",
-  "run_time": "2026-06-09T18:10:07.866923",
+  "run_time": "2026-06-09T18:35:06.014307",
   "total_rules": 12,
   "passed": 6,
   "failed": 6,
@@ -11,4 +11,85 @@
       "rule": "No null order IDs",
       "column": "order_id",
       "severity": "CRITICAL",
-      "passed": 
+      "passed": true,
+      "error": null
+    },
+    {
+      "rule": "No null customer IDs",
+      "column": "customer_id",
+      "severity": "CRITICAL",
+      "passed": true,
+      "error": null
+    },
+    {
+      "rule": "Order IDs are unique",
+      "column": "order_id",
+      "severity": "CRITICAL",
+      "passed": false,
+      "error": null
+    },
+    {
+      "rule": "No negative prices",
+      "column": "unit_price",
+      "severity": "CRITICAL",
+      "passed": false,
+      "error": null
+    },
+    {
+      "rule": "Quantity is valid",
+      "column": "quantity",
+      "severity": "CRITICAL",
+      "passed": false,
+      "error": null
+    },
+    {
+      "rule": "Total amount is positive",
+      "column": "total_amount",
+      "severity": "CRITICAL",
+      "passed": true,
+      "error": null
+    },
+    {
+      "rule": "Total matches calculation",
+      "column": "TABLE",
+      "severity": "CRITICAL",
+      "passed": false,
+      "error": null
+    },
+    {
+      "rule": "Status values are valid",
+      "column": "status",
+      "severity": "CRITICAL",
+      "passed": false,
+      "error": null
+    },
+    {
+      "rule": "Region values are valid",
+      "column": "region",
+      "severity": "CRITICAL",
+      "passed": true,
+      "error": null
+    },
+    {
+      "rule": "No future order dates",
+      "column": "order_date",
+      "severity": "CRITICAL",
+      "passed": false,
+      "error": null
+    },
+    {
+      "rule": "Order ID format is valid",
+      "column": "order_id",
+      "severity": "CRITICAL",
+      "passed": true,
+      "error": null
+    },
+    {
+      "rule": "Email null rate acceptable",
+      "column": "customer_email",
+      "severity": "WARNING",
+      "passed": true,
+      "error": null
+    }
+  ]
+}
