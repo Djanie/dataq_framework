@@ -1,0 +1,76 @@
+{
+  "run_time": "2026-06-10T11:39:31.893163",
+  "batch_metrics": {
+    "row_count": 1005,
+    "avg_order_value": 2646.15,
+    "null_email_rate": 0.0199,
+    "avg_quantity": 10.59,
+    "unique_customers": 940,
+    "negative_price_count": 10
+  },
+  "anomalies_found": 2,
+  "checks": [
+    {
+      "metric": "row_count",
+      "current": 1005,
+      "historical_mean": 999.3556,
+      "historical_std": 26.5464,
+      "z_score": 0.2126,
+      "threshold": 3.0,
+      "anomaly": false,
+      "reason": "Within normal range"
+    },
+    {
+      "metric": "avg_order_value",
+      "current": 2646.15,
+      "historical_mean": 128.7884,
+      "historical_std": 9.1545,
+      "z_score": 274.9856,
+      "threshold": 3.0,
+      "anomaly": true,
+      "reason": "Z-score 274.99 exceeds threshold 3.0"
+    },
+    {
+      "metric": "null_email_rate",
+      "current": 0.0199,
+      "historical_mean": 0.0201,
+      "historical_std": 0.0049,
+      "z_score": 0.0337,
+      "threshold": 3.0,
+      "anomaly": false,
+      "reason": "Within normal range"
+    },
+    {
+      "metric": "avg_quantity",
+      "current": 10.59,
+      "historical_mean": 9.9797,
+      "historical_std": 0.8935,
+      "z_score": 0.683,
+      "threshold": 3.0,
+      "anomaly": false,
+      "reason": "Within normal range"
+    },
+    {
+      "metric": "row_count",
+      "current": 1005,
+      "q1": 987.2685,
+      "q3": 1015.8101,
+      "iqr": 28.5416,
+      "lower_fence": 944.4561,
+      "upper_fence": 1058.6224,
+      "anomaly": false,
+      "reason": "Within normal range"
+    },
+    {
+      "metric": "avg_order_value",
+      "current": 2646.15,
+      "q1": 122.9089,
+      "q3": 135.4466,
+      "iqr": 12.5378,
+      "lower_fence": 104.1022,
+      "upper_fence": 154.2532,
+      "anomaly": true,
+      "reason": "Value 2646.15 outside fences [104.10, 154.25]"
+    }
+  ]
+}
